@@ -1,0 +1,132 @@
+# comment 
+
+my Operator Precedence (Highest to Lowest)
+Precedence  	Operator	            Description
+1 (Highest)	    ()	                    Parentheses (grouping)
+3		        +x, -x, ~x not call     Unary plus, minus, bitwise NOT, Logical NOT any type call
+2		        **                      Exponentiation (right-to-left)
+4		        *, /, //, %             Multiplication, division, floor division, modulo
+5		        +, -                    Addition, subtraction
+6		        <<, >>                  Bitwise shift left, right
+7		        &                       Bitwise AND
+8		        ^                       Bitwise XOR
+9		        |                       Bitwise OR
+10	            ==, !=, >, <, >=, <=	Comparisons (all have the same precedence)
+11	            and	                    Logical AND
+12 (Lowest)		or                      Logical OR
+
+int: 0-9
+string -> \\, \n, \t, \s, \  
+false
+true
+
+var:
+    rule: const, let name, name,...n = (expr), expr,...n;
+    2.
+    3. reAssige data:
+        rule: name, name,...n  = expr, expr,...n;  
+    
+    call var: 
+        rule: name; 
+        eg. a; 
+        eg. b; 
+        eg. c; 
+        eg. d; 
+
+array:
+    rule: const let name = [...];
+    rule: [item, item, ....]
+    nd arr:
+        1d-> [expr, expr,...n item]
+        2d-> [[expr, expr...], [expr, expr...],...n item]
+        3d-> [[[expr, expr...]], [[expr, expr...]]...n item]  
+        nd-> [] make
+    item rule: ((call) (const)) (const array->[])
+
+    reAssige rule: name[expr]... = expr;  
+
+function:
+    rule:   fun name(var, var,...n)  
+            {
+                ins;
+                ins;
+                n...;
+                return expr;
+            }; 
+        call:
+            name(expr, expr, ....n);
+            name(expr, expr, ....n)();
+            name(expr, expr, ....n).n;
+            name(expr, expr, ....n).n();
+
+if elif else:
+    if (expr){
+        ins;
+        n...;
+    }elif (expr){
+        ins;
+        n...;
+    }else{
+        ins;
+        n...;
+    };
+
+while: 
+        while (expr)
+        {
+            ins;
+            n...;
+            continue;
+            break;
+        };
+
+------------------ok-----------------
+
+switch, case, default, rs, break:
+    switch (expr)
+    {
+    rs (op) expr:
+        ins;
+        n...;
+        break;
+        continue;
+    case expr:
+        ins;
+        n...;
+        break;
+        continue;
+
+    default:
+        ins;
+        n...;
+        break;
+    };
+
+class:
+    rule: 
+        struct name
+        {
+            data: (var) (pointer) (array)
+        };
+
+        eg. struct a 
+            {
+                let a = 12; 
+            };
+
+    call: 
+        rule: 
+        struct name name; 
+        eg. a aa;
+        eg. a aa, bb, cc, ...n;
+        eg. aa.a;
+        reAssige:  
+        eg. aa.a = 15;
+        eg. aa.a.nay...n; 
+        eg. aa.a.nay...n(); 
+
+import:
+    import modules name as a
+
+    a.a.a....;
+    a.a().a....;

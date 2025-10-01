@@ -1,0 +1,131 @@
+# -------------------------------
+# Unary and Binary Operator Tests
+# -------------------------------
+echo(+1, " -> Unary plus: value as it is\n");            # Unary plus, value unchanged
+echo(-1, " -> Unary minus: negative value\n");           # Unary minus, negative
+echo(~1, " -> Bitwise NOT: flips all bits\n");           # Bitwise NOT, flips bits
+echo(not 1, " -> Logical NOT: True->False, False->True\n"); # Logical NOT
+echo(1 ** 1, " -> Exponentiation: 1^1\n");              # Power operation
+echo(1 * 1, " -> Multiplication\n");                    # Multiplication
+echo(1 / 1, " -> Division\n");                          # Division
+echo(1 // 1, " -> Floor division\n");                   # Floor division
+echo(1 % 1, " -> Modulo\n");                            # Modulo
+echo(1 + 1, " -> Addition\n");                          # Addition
+echo(1 - 1, " -> Subtraction\n");                       # Subtraction
+echo(1 >> 1, " -> Bitwise right shift\n");              # Right shift
+echo(1 << 1, " -> Bitwise left shift\n");               # Left shift
+echo(1 & 1, " -> Bitwise AND\n");                       # Bitwise AND
+echo(1 ^ 1, " -> Bitwise XOR\n");                       # Bitwise XOR
+echo(1 | 1, " -> Bitwise OR\n");                        # Bitwise OR
+echo(1 == 1, " -> Equal comparison\n");                 # Equality check
+echo(1 != 1, " -> Not equal comparison\n");             # Not equal
+echo(1 > 1, " -> Greater than comparison\n");           # Greater than
+echo(1 < 1, " -> Less than comparison\n");              # Less than
+echo(1 <= 1, " -> Less than or equal comparison\n");    # Less than or equal
+echo(1 >= 1, " -> Greater than or equal comparison\n"); # Greater than or equal
+echo(1 and 1, " -> Logical AND\n");                     # Logical AND
+echo(1 or 1, " -> Logical OR\n");                       # Logical OR
+
+# -------------------------------
+# Variable Assignment and Reassignment
+# -------------------------------
+let s = 0;             # Declare variable s
+let m1 = 0;            # Declare variable m1
+
+s = 12;                # Reassign s
+m1 = 25;               # Reassign m1
+echo(">>> Variable Reassignment Test <<<");
+echo(s, " [s reassigned]");
+echo(m1, " [m1 reassigned]");
+
+# -------------------------------
+# Multiple Variable Declaration
+# -------------------------------
+echo(">>> Multiple Declaration Test <<<");
+let s1, m11 = 1, 25;   # Declare multiple variables, only m11 initialized
+echo(s1, " [s1 uninitialized]"); 
+echo(m11, " [m11 init]"); 
+
+# -------------------------------
+# Array / List Assignment
+# -------------------------------
+echo(">>> Array Assignment Test <<<");
+s = [[15, 'samim'], 1 + 1, s];  # Nested array
+echo(s, " [array assigned to s]");
+echo(s[0], " [s[0]]");
+echo(s[0][1], " [s[0][1]]");
+
+# -------------------------------
+# Function Definition and Call
+# -------------------------------
+echo(">>> Function Test <<<");
+fun sum (var l = 0, var l1 = 1)    # Define function with default args
+{
+    return l + l1;                 # Return sum
+};
+echo(sum(12, 48), " [sum(12,48) call]"); # Call function
+
+# -------------------------------
+# Conditional Test
+# -------------------------------
+echo(">>> Conditional Test <<<");
+s = 0;
+if (s == 1)
+{
+    echo("1 eq [if branch]");      # If branch
+}elif (s == 0){
+    echo("0 eq [elif branch]");    # Elif branch
+}else{
+    echo("els [else branch]");     # Else branch
+};
+
+# -------------------------------
+# While Loop Test 1
+# -------------------------------
+echo(">>> While Loop Test 1 <<<");
+let i = 12;
+while (1)                          # Infinite loop
+{
+    echo("break [while-1 enter]");
+    break;                         # Break immediately
+    echo("break11 [after break, unreachable]");
+};
+
+# -------------------------------
+# While Loop Test 2
+# -------------------------------
+echo(">>> While Loop Test 2 <<<");
+i = 2;
+while (i)                          # Loop until i becomes 0/false
+{
+    i = i + 1;
+    echo(i, " [while-2 increment + continue]");
+    if (i == 4)
+    {
+        echo("loop break [i == 4]"); # Break when i==4
+        break;
+    };
+    continue;                        # Continue to next iteration
+    echo("continue11 [unreachable]");
+};
+
+# -------------------------------
+# String Operations Test
+# -------------------------------
+echo(">>> String Operations Test <<<");
+s = "\"samim " + "sk\"";            # Concatenate strings
+echo(len(s), " -> len(s)\n");       # String length
+echo(s, " -> s value\n");            # Print string
+echo(addStr(s, "\\s(sa"), " -> addStr(s, \"\\s(sa\")\n"); # Add string
+echo(eqStr(s, "s"), " -> eqStr(s, \"s\")\n");            # Compare strings
+echo(TypeName(s), " -> TypeName(s)\n");                  # Type of s
+echo(getIndexStr(s, 0), " -> getIndexStr(s, 0)\n");      # s get Index 0 
+
+# -------------------------------
+# List / Array Operations Test
+# -------------------------------
+echo(">>> List Operations Test <<<");
+s = [];                              # Empty list
+echo(s, " -> empty list\n");
+append(s, 1);                        # Append element
+echo(s, " -> after append(1)\n");
