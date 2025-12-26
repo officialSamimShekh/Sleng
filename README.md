@@ -45,6 +45,7 @@ It supports standard operators, control flow statements, arrays, multi-dimension
 * **Integers:** `0-9`
 * **Strings:** Supports escape sequences `\\`, `\n`, `\t`, `\s`
 * **Booleans:** `true`, `false`
+* **array:** `items`
 
 ---
 
